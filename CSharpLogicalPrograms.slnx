@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Basic/Basic.csproj" />
+  <Project Path="CSharpLogicalPrograms/CSharpLogicalPrograms.csproj" />
+</Solution>
